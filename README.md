@@ -1,14 +1,12 @@
 <div align="center">
 
-  <img src="static/images/logo.svg" alt="Food-Flow Logo" width="64" height="64" />
-
-  <h1>Food-Flow</h1>
-
   <img
     src="docs/assets/readme/food-flow-banner.gif"
-    alt="Food-Flow — Animated 3D food donation and sharing scene: Good Food Deserves a Second Destination"
+    alt="Food-Flow — Expiry-Aware Surplus Food Rescue Platform: Good Food Deserves a Second Destination"
     width="100%"
   />
+
+  <br />
 
   <p><strong>Share More Food. Waste Less. Build a Better Community.</strong></p>
 
@@ -89,7 +87,7 @@ Food-Flow is designed around the central creative thesis: **"Good Food Deserves 
 | **Natural Orange** | `#E99B52` | Urgency indicators, countdown highlights, recipient callouts |
 | **Dark Charcoal** | `#26332D` | High-contrast body typography and structural headings |
 
-The 3D hero banner (`docs/assets/readme/food-flow-banner.gif`) illustrates this identity in motion: fresh produce and artisan bread move from woven donor baskets on the left, travel across an arched timber-and-emerald bridge inside a donation crate, and arrive at a warm community sharing table with prepared bowls and packaged meals on the right.
+The animated 3D hero banner (`docs/assets/readme/food-flow-banner.gif`, with static preview `docs/assets/readme/food-flow-banner.png`) embodies Food-Flow's deep forest-emerald editorial design system (`#022C22` → `#064E3B` with `#34D399` emerald and `#F59E0B` amber accents): pairing the vector brand mark, live expiry-countdown and 8-character pickup-token telemetry indicators, and a studio-lit 3D handcrafted oak-and-emerald food-sharing crate surrounded by a sculptural emerald-glass and brass flow ribbon.
 
 ---
 
